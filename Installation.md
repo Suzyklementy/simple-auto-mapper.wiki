@@ -4,3 +4,4 @@ CLI Command:
 ```bash
 dotnet add package SimpleAutoMapperSuzyklementy
 ```
+Adding `--version` parameter you can choose specific version you want to install
