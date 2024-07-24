@@ -1,5 +1,8 @@
 Examples of Simple AutoMapper usage.
 
+- [Mapping classes](#Mapping-two-classes)
+- [Mapping classes with value objects](#Mapping-classes-with-properties-that-are-value-objects)
+
 # Mapping two classes
 
 Original class:
