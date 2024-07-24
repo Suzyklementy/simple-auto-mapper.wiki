@@ -74,3 +74,29 @@ var exampleDto = AutoMapperService.MapWithValueObjects<ExampleWithValueObject, E
 ```
 
 _MapWithValueObjects_ method works similar to _Map_ method but, when property is a value object, its means property type contains another property/ies in itself, method will get this property and map it to target class if types are matching. It work only when value object has only one property in itself. 
+
+# Configure custom map
+
+When some property cannot be mapped by AutoMapper itself or you want to map it different way, you can configure custom map for this property. For example from  [First usage](#Mapping-two-classes) we want to _description_ in _ExampleDto_ get value from _SecureData_ in _Example_.
+
+```csharp
+var example = new Example()
+{
+    Id = 1,
+    Name = "Test",
+    Description = "Test Description",
+    SecureData = "Secured Data"
+};
+
+AutoMapperConfiguration<Example, ExampleDto>.ConfigureMap(x => x.Name, x => x.SecureData); // Configure custom map for Name property
+var exampleDto = AutoMapperService.Map<Example, ExampleDto>(example);
+
+Console.WriteLine($"Description: {exampleDto.Description}"); // output: Description: Secured Data
+```
+
+Using static class _AutoMapperConfiguration_ with 2 generic types with _ConfigureMap_ method you can configure custom map for them. Second expression in this method doesn't have to get value from x (first generic type), also you can type value by yourself like _"Test"_.
+
+Output:
+```bash
+Description: Secured Data
+```
