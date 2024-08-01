@@ -6,3 +6,5 @@
 ***
 
 ### Others
+
+- [Reporting Bugs and Errors](Reporting-Bugs-and-Errors)
