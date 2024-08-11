@@ -92,7 +92,7 @@ var example = new Example()
 AutoMapperConfiguration<Example, ExampleDto>.ConfigureMap(x => x.Name, x => x.SecureData); // Configure custom map for Name property
 var exampleDto = AutoMapperService.Map<Example, ExampleDto>(example);
 
-Console.WriteLine($"Description: {exampleDto.Description}"); // output: Description: Secured Data
+Console.WriteLine($"Name: {exampleDto.Name}"); // output: Name: Secured Data
 ```
 
 Using static class _AutoMapperConfiguration_ with 2 generic types with _ConfigureMap_ method you can configure custom map for them. Second expression in this method doesn't have to get value from x (first generic type), also you can type value by yourself like _"Test"_.
