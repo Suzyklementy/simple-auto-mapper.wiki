@@ -29,15 +29,15 @@ public class ExampleDto
 
 Usage in code:
 ```csharp
-       var example = new Example() // creating instance of base class
-       {
-           Id = 1,
-           Name = "Test",
-           Description = "Test Description",
-           SecureData = "Secured Data"
-       };
+var example = new Example() // creating instance of base class
+{
+    Id = 1,
+    Name = "Test",
+    Description = "Test Description",
+    SecureData = "Secured Data"
+};
 
-       var exampleDto = AutoMapperService.Map<Example, ExampleDto>(example); // mapping base class to its DTO and return it
+var exampleDto = AutoMapperService.Map<Example, ExampleDto>(example); // mapping base class to its DTO and return it
 ```
 
 After refering to static class _AutoMapperService_ and using a _Map_ method you can map class that is provide as a method parameter, This class type is first method generic type whereas, second generic type is type that base class will be mapped into. These two classes must contain public parameterless concructor and they cannot be abstract classes.
