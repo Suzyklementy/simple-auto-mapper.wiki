@@ -9,6 +9,7 @@
 
 - [Referring](Reffering-To-AutoMapper-Classes)
 - [AutoMapperService](AutoMapperService)
+- [Configuration](Configuration)
 
 ***
 
