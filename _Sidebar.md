@@ -8,6 +8,7 @@
 ### Technical Documentation
 
 - [Referring](Reffering-To-AutoMapper-Classes)
+- [AutoMapperService](AutoMapperService)
 
 ### Others
 
